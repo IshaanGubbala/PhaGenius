@@ -1,0 +1,16 @@
+pandas
+numpy
+biopython
+scikit-learn
+xgboost
+lightgbm
+shap
+optuna
+matplotlib
+seaborn
+plotly
+geopandas
+scipy
+deap
+pulp
+joblib

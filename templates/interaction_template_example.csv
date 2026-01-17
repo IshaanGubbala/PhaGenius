@@ -1,0 +1,4 @@
+phage_id,phage_accession,bacteria_id,bacteria_accession,interaction,source_paper
+Phage_KP1,MK123456,Strain1,GCA_001,1,Philipson2018
+Phage_KP1,MK123456,Strain2,GCA_002,1,Philipson2018
+Phage_KP1,MK123456,Strain3,GCA_003,0,Philipson2018
